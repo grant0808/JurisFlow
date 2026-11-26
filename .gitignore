@@ -1,0 +1,7 @@
+.env
+*ipynb
+*zip
+
+# ai
+.claude
+CLAUDE.md
