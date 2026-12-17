@@ -1,6 +1,5 @@
 .env
 .venv
-*ipynb
 *zip
 
 # ai
